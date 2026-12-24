@@ -1,0 +1,14 @@
+T03 constraint violation: occupied slot
+OK   confirm BOOKING-0006 (Tech-A 14:00, held by BOOKING-0002) rejected
+       expected: 'SlotOccupiedError: cannot confirm BOOKING-0006: Tech-A at 14:00 is already occupied by BOOKING-0002'
+       observed: 'SlotOccupiedError: cannot confirm BOOKING-0006: Tech-A at 14:00 is already occupied by BOOKING-0002'
+OK   create BOOKING-9100 at occupied Tech-A 14:00 rejected
+       expected: 'SlotOccupiedError: Tech-A at 14:00 is already occupied by BOOKING-0002'
+       observed: 'SlotOccupiedError: Tech-A at 14:00 is already occupied by BOOKING-0002'
+OK   data unchanged after both rejections
+       expected: True
+       observed: True
+OK   state file also unchanged (reload)
+       expected: True
+       observed: True
+RESULT: PASS

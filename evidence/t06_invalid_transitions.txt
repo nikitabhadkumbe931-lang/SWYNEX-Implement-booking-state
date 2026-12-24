@@ -1,0 +1,17 @@
+T06 invalid transitions and unknown id
+OK   cancel closed BOOKING-0003
+       expected: "InvalidTransitionError: cannot cancel BOOKING-0003: status is 'closed' (allowed from: open, pending)"
+       observed: "InvalidTransitionError: cannot cancel BOOKING-0003: status is 'closed' (allowed from: open, pending)"
+OK   confirm pending BOOKING-0001
+       expected: "InvalidTransitionError: cannot confirm BOOKING-0001: status is 'pending' (allowed from: open)"
+       observed: "InvalidTransitionError: cannot confirm BOOKING-0001: status is 'pending' (allowed from: open)"
+OK   complete open BOOKING-0006
+       expected: "InvalidTransitionError: cannot complete BOOKING-0006: status is 'open' (allowed from: pending)"
+       observed: "InvalidTransitionError: cannot complete BOOKING-0006: status is 'open' (allowed from: pending)"
+OK   unknown id
+       expected: 'NotFoundError: unknown booking_id: BOOKING-9999'
+       observed: 'NotFoundError: unknown booking_id: BOOKING-9999'
+OK   invalid status in input rejected
+       expected: "InputError: line 2 BOOKING-9003: status 'reopened' not in ['open', 'pending', 'closed']"
+       observed: "InputError: line 2 BOOKING-9003: status 'reopened' not in ['open', 'pending', 'closed']"
+RESULT: PASS

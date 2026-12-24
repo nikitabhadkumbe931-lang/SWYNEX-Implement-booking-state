@@ -1,0 +1,38 @@
+> init: OK: loaded 24 records into output/bookings_state.json
+
+> python booking_state.py conflicts
+1 double-booked group(s) in existing data (reported, not changed)
+  Tech-B at 09:00: BOOKING-0001, BOOKING-0005, BOOKING-0007, BOOKING-0010, BOOKING-0021, BOOKING-0024
+
+> python booking_state.py summary
+status counts: {'open': 3, 'pending': 10, 'closed': 11, 'cancelled': 0}
+
+> python booking_state.py confirm BOOKING-0006
+REJECTED (SlotOccupiedError): cannot confirm BOOKING-0006: Tech-A at 14:00 is already occupied by BOOKING-0002
+
+> python booking_state.py confirm BOOKING-0022
+OK: BOOKING-0022 is now pending
+
+> python booking_state.py cancel BOOKING-0013
+OK: BOOKING-0013 is now cancelled
+
+> python booking_state.py create BOOKING-0025 Repair 14:00 Tech-A
+REJECTED (SlotOccupiedError): Tech-A at 14:00 is already occupied by BOOKING-0002
+
+> python booking_state.py create BOOKING-0025 Repair 10:30 Tech-C
+OK: BOOKING-0025 created as open
+
+> python booking_state.py cancel BOOKING-0003
+REJECTED (InvalidTransitionError): cannot cancel BOOKING-0003: status is 'closed' (allowed from: open, pending)
+
+> python booking_state.py summary
+status counts: {'open': 2, 'pending': 11, 'closed': 11, 'cancelled': 1}
+
+> (restart: new process) show BOOKING-0022
+{
+  "booking_id": "BOOKING-0022",
+  "service": "Repair",
+  "slot": "10:30",
+  "status": "pending",
+  "technician": "Tech-A"
+}

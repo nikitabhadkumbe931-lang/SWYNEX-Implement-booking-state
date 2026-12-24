@@ -1,0 +1,208 @@
+{
+  "bookings": {
+    "BOOKING-0001": {
+      "booking_id": "BOOKING-0001",
+      "service": "Installation",
+      "slot": "09:00",
+      "status": "pending",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0002": {
+      "booking_id": "BOOKING-0002",
+      "service": "Repair",
+      "slot": "14:00",
+      "status": "pending",
+      "technician": "Tech-A"
+    },
+    "BOOKING-0003": {
+      "booking_id": "BOOKING-0003",
+      "service": "Installation",
+      "slot": "14:00",
+      "status": "closed",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0004": {
+      "booking_id": "BOOKING-0004",
+      "service": "Consultation",
+      "slot": "10:30",
+      "status": "pending",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0005": {
+      "booking_id": "BOOKING-0005",
+      "service": "Installation",
+      "slot": "09:00",
+      "status": "pending",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0006": {
+      "booking_id": "BOOKING-0006",
+      "service": "Installation",
+      "slot": "14:00",
+      "status": "open",
+      "technician": "Tech-A"
+    },
+    "BOOKING-0007": {
+      "booking_id": "BOOKING-0007",
+      "service": "Consultation",
+      "slot": "09:00",
+      "status": "pending",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0008": {
+      "booking_id": "BOOKING-0008",
+      "service": "Repair",
+      "slot": "14:00",
+      "status": "pending",
+      "technician": "Tech-C"
+    },
+    "BOOKING-0009": {
+      "booking_id": "BOOKING-0009",
+      "service": "Consultation",
+      "slot": "10:30",
+      "status": "closed",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0010": {
+      "booking_id": "BOOKING-0010",
+      "service": "Installation",
+      "slot": "09:00",
+      "status": "pending",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0011": {
+      "booking_id": "BOOKING-0011",
+      "service": "Repair",
+      "slot": "09:00",
+      "status": "closed",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0012": {
+      "booking_id": "BOOKING-0012",
+      "service": "Consultation",
+      "slot": "09:00",
+      "status": "closed",
+      "technician": "Tech-C"
+    },
+    "BOOKING-0013": {
+      "booking_id": "BOOKING-0013",
+      "service": "Consultation",
+      "slot": "10:30",
+      "status": "cancelled",
+      "technician": "Tech-C"
+    },
+    "BOOKING-0014": {
+      "booking_id": "BOOKING-0014",
+      "service": "Installation",
+      "slot": "10:30",
+      "status": "closed",
+      "technician": "Tech-C"
+    },
+    "BOOKING-0015": {
+      "booking_id": "BOOKING-0015",
+      "service": "Consultation",
+      "slot": "09:00",
+      "status": "closed",
+      "technician": "Tech-C"
+    },
+    "BOOKING-0016": {
+      "booking_id": "BOOKING-0016",
+      "service": "Installation",
+      "slot": "09:00",
+      "status": "pending",
+      "technician": "Tech-A"
+    },
+    "BOOKING-0017": {
+      "booking_id": "BOOKING-0017",
+      "service": "Consultation",
+      "slot": "14:00",
+      "status": "closed",
+      "technician": "Tech-A"
+    },
+    "BOOKING-0018": {
+      "booking_id": "BOOKING-0018",
+      "service": "Repair",
+      "slot": "09:00",
+      "status": "closed",
+      "technician": "Tech-C"
+    },
+    "BOOKING-0019": {
+      "booking_id": "BOOKING-0019",
+      "service": "Installation",
+      "slot": "10:30",
+      "status": "closed",
+      "technician": "Tech-A"
+    },
+    "BOOKING-0020": {
+      "booking_id": "BOOKING-0020",
+      "service": "Installation",
+      "slot": "10:30",
+      "status": "closed",
+      "technician": "Tech-C"
+    },
+    "BOOKING-0021": {
+      "booking_id": "BOOKING-0021",
+      "service": "Installation",
+      "slot": "09:00",
+      "status": "pending",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0022": {
+      "booking_id": "BOOKING-0022",
+      "service": "Repair",
+      "slot": "10:30",
+      "status": "pending",
+      "technician": "Tech-A"
+    },
+    "BOOKING-0023": {
+      "booking_id": "BOOKING-0023",
+      "service": "Consultation",
+      "slot": "14:00",
+      "status": "closed",
+      "technician": "Tech-A"
+    },
+    "BOOKING-0024": {
+      "booking_id": "BOOKING-0024",
+      "service": "Consultation",
+      "slot": "09:00",
+      "status": "pending",
+      "technician": "Tech-B"
+    },
+    "BOOKING-0025": {
+      "booking_id": "BOOKING-0025",
+      "service": "Repair",
+      "slot": "10:30",
+      "status": "open",
+      "technician": "Tech-C"
+    }
+  },
+  "history": [
+    {
+      "time": "2026-12-23T05:19:08+00:00",
+      "booking_id": null,
+      "action": "init",
+      "detail": "loaded 24 records from practice-data.csv"
+    },
+    {
+      "time": "2026-12-23T05:19:08+00:00",
+      "booking_id": "BOOKING-0022",
+      "action": "confirm",
+      "from": "open",
+      "to": "pending"
+    },
+    {
+      "time": "2026-12-23T05:19:08+00:00",
+      "booking_id": "BOOKING-0013",
+      "action": "cancel",
+      "from": "open",
+      "to": "cancelled"
+    },
+    {
+      "time": "2026-12-23T05:19:08+00:00",
+      "booking_id": "BOOKING-0025",
+      "action": "create",
+      "from": null,
+      "to": "open"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+booking_id,BOOKING-0001,Synthetic identifier; preserve as text
+service,Installation,Service; fictional practice value
+slot,09:00,Slot; fictional practice value
+status,pending,Status; fictional practice value
+technician,Tech-B,Technician; fictional practice value

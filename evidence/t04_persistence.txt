@@ -1,0 +1,14 @@
+T04 persistence after restart
+OK   BOOKING-0022 after reload
+       expected: 'pending'
+       observed: 'pending'
+OK   BOOKING-0013 after reload
+       expected: 'cancelled'
+       observed: 'cancelled'
+OK   history entries (init + 2 changes)
+       expected: 3
+       observed: 3
+OK   reloaded data identical to in-memory data
+       expected: True
+       observed: True
+RESULT: PASS

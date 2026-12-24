@@ -1,0 +1,8 @@
+T08 existing double bookings in the input data
+OK   double-booked groups
+       expected: {('Tech-B', '09:00'): ['BOOKING-0001', 'BOOKING-0005', 'BOOKING-0007', 'BOOKING-0010', 'BOOKING-0021', 'BOOKING-0024']}
+       observed: {('Tech-B', '09:00'): ['BOOKING-0001', 'BOOKING-0005', 'BOOKING-0007', 'BOOKING-0010', 'BOOKING-0021', 'BOOKING-0024']}
+OK   all 6 stay pending (not silently changed)
+       expected: ['pending', 'pending', 'pending', 'pending', 'pending', 'pending']
+       observed: ['pending', 'pending', 'pending', 'pending', 'pending', 'pending']
+RESULT: PASS

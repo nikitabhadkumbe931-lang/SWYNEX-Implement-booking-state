@@ -1,0 +1,14 @@
+T05 slot is released when the holder is cancelled or completed
+OK   occupant of Tech-A 14:00 after cancelling BOOKING-0002
+       expected: None
+       observed: None
+OK   confirm BOOKING-0006 now succeeds -> status
+       expected: 'pending'
+       observed: 'pending'
+OK   slot now held by BOOKING-0006
+       expected: 'BOOKING-0006'
+       observed: 'BOOKING-0006'
+OK   slot free again after complete
+       expected: None
+       observed: None
+RESULT: PASS

@@ -1,0 +1,3 @@
+booking_id,service,slot,status,technician
+BOOKING-9001,Repair,09:00,open,
+BOOKING-9002,Installation,10:30,open,Tech-A

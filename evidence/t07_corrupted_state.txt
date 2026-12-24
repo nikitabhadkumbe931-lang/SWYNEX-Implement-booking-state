@@ -1,0 +1,8 @@
+T07 corrupted state file
+OK   load of corrupted file rejected
+       expected: 'StateFileError: state file is corrupted'
+       observed: 'StateFileError: state file is corrupted'
+OK   file content not overwritten
+       expected: '{"bookings": {'
+       observed: '{"bookings": {'
+RESULT: PASS

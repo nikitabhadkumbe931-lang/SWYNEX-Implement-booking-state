@@ -1,0 +1,23 @@
+T02 empty and missing input
+OK   header-only CSV rejected
+       expected: 'InputError: input has no records (empty file)'
+       observed: 'InputError: input has no records (empty file)'
+OK   missing CSV file rejected
+       expected: 'InputError'
+       observed: 'InputError'
+OK   no state file created by failed init
+       expected: False
+       observed: False
+OK   load before init rejected
+       expected: 'StateFileError'
+       observed: 'StateFileError'
+OK   missing technician kept as empty (not filled in)
+       expected: ''
+       observed: ''
+OK   confirm with missing technician rejected
+       expected: 'MissingValueError: cannot confirm BOOKING-9001: technician is missing'
+       observed: 'MissingValueError: cannot confirm BOOKING-9001: technician is missing'
+OK   status unchanged after rejection
+       expected: 'open'
+       observed: 'open'
+RESULT: PASS
